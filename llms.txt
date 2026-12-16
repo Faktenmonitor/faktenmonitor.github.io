@@ -110,9 +110,12 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 - [Erwerbstätige (Arbeitsort), Veränderung in %](https://faktenmonitor.github.io/arbeitsnachfrage/erwerbstaetige-arbeitsort-veraenderung-in-prozent.html): AK ETR der Länder, 2019-2025
 - [Arbeitsvolumen, Veränderung in %](https://faktenmonitor.github.io/arbeitsnachfrage/arbeitsvolumen-veraenderung-in-prozent.html): AK ETR der Länder, 2019-2025
 - [Arbeitsstunden pro Jahr](https://faktenmonitor.github.io/arbeitsnachfrage/arbeitsstunden-pro-jahr.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2025
-- [Pendlersaldo je 100 Erwerbstätige](https://faktenmonitor.github.io/arbeitsnachfrage/pendlersaldo-je-100-erwerbstaetige.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2024
-- [Auspendler in % der Beschäftigten am Wohnort](https://faktenmonitor.github.io/arbeitsnachfrage/auspendler-in-prozent-der-beschaeftigten-am-wohnort.html): Bundesagentur für Arbeit, 2019-2025
-- [Einpendler in % der Beschäftigten am Arbeitsort](https://faktenmonitor.github.io/arbeitsnachfrage/einpendler-in-prozent-der-beschaeftigten-am-arbeitsort.html): Bundesagentur für Arbeit, 2019-2025
+- [Pendlersaldo (Erwerbstätige) je 100 Erwerbstätige](https://faktenmonitor.github.io/arbeitsnachfrage/pendlersaldo-je-100-erwerbstaetige.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2024
+- [Auspendler (SV-Beschäftigte) in % der Beschäftigten am Wohnort](https://faktenmonitor.github.io/arbeitsnachfrage/auspendler-in-prozent-der-beschaeftigten-am-wohnort.html): Bundesagentur für Arbeit, 2019-2025
+- [Einpendler (SV-Beschäftigte) in % der Beschäftigten am Arbeitsort](https://faktenmonitor.github.io/arbeitsnachfrage/einpendler-in-prozent-der-beschaeftigten-am-arbeitsort.html): Bundesagentur für Arbeit, 2019-2025
+- [Pendlerverflechtungen: Auspendler (SVB-Beschäftigte) nach Zielländern in % der Beschäftigten am Wohnort](https://faktenmonitor.github.io/arbeitsnachfrage/pendlerverflechtungen-auspendler-svb-beschaeftigte-nach-ziellaendern-i.html): Bundesagentur für Arbeit, 2025
+- [Pendlerverflechtungen: Einpendler (SV-Beschäftigte) nach Herkunftsländern in % der Beschäftigten am Arbeitsort](https://faktenmonitor.github.io/arbeitsnachfrage/pendlerverflechtungen-einpendler-sv-beschaeftigte-nach-herkunftslaende.html): Bundesagentur für Arbeit, 2025
+- [Pendlerverflechtungen: Pendlersaldo (SV-Beschäftigte) nach Ländern in % der Beschäftigten am Arbeitsort](https://faktenmonitor.github.io/arbeitsnachfrage/pendlerverflechtungen-pendlersaldo-sv-beschaeftigte-nach-laendern-in-p.html): Bundesagentur für Arbeit, 2025
 
 ## Arbeitslosigkeit
 
