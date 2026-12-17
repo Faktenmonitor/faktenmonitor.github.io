@@ -148,3 +148,6 @@ svg.euk .lbl { font: 600 11px var(--sans); fill: var(--ink); text-anchor: middle
 .chart [data-tip] { cursor: help; } .chart rect[data-tip]:hover { stroke: var(--ink); stroke-width: 1.4; }
 .chart .hit { stroke: transparent; stroke-width: 9; pointer-events: stroke; }
 .chart .eu-ber { stroke: var(--ink); stroke-width: .8; }  /* Rahmen für den schraffierten Berlin-Balken im EU-Vergleich */
+
+/* Verwandte Indikatoren am Seitenende */
+.related { margin: 32px 0 8px; max-width: 760px; } .related h2 { margin-bottom: 6px; }

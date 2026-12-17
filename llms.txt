@@ -2,7 +2,7 @@
 
 > Der ifo Faktenmonitor wurde mit Unterstützung der Mitteldeutschen Stiftung Wissenschaft und Bildung erstellt und im Mai 2025 erstmalig der Öffentlichkeit vorgestellt. Enthalten sind rund 300 wirtschaftsbezogene Indikatoren für alle 16 Bundesländer (meist für die Jahre ab 2019). Für einige Indikatoren werden darüber hinaus auch Vergleichsdaten für europäische (NUTS-1-)Regionen und Länder bereitgestellt.
 
-Stand: 25.11.2026. Alle Daten maschinenlesbar: https://faktenmonitor.github.io/faktenmonitor_daten.csv
+Stand: 17.12.2026. Alle Daten maschinenlesbar: https://faktenmonitor.github.io/faktenmonitor_daten.csv
 
 Lizenz: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), nicht-kommerzielle Nutzung mit Quellenangabe; kommerzielle Nutzung nur nach Vereinbarung (ragnitz@ifo.de). Einzelheiten: https://faktenmonitor.github.io/lizenz.html. Quellenangabe: ifo Faktenmonitor, ifo Institut / Mitteldeutsche Stiftung Wissenschaft und Bildung
 
@@ -17,8 +17,8 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 - [Kapitalproduktivität; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/kapitalproduktivitaet-westdeutschland-100.html): eigene Berechnung auf Basis Grunddaten AK VGR der Länder, 2019-2023
 - [Totale Faktorproduktivität; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/totale-faktorproduktivitaet-westdeutschland-100.html): eigene Berechnung auf Basis Grunddaten AK VGR der Länder, 2019-2023
 - [Bruttowertschöpfung je Erwerbstätigen, Baugewerbe; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-erwerbstaetigen-baugewerbe-westdeutschland-100.html): AK VGR der Länder, 2019-2025
-- [Bruttowertschöpfung je Erwerbstätigen, Verarbeitendes Gewerbe;, Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-erwerbstaetigen-verarbeitendes-gewerbe-westdeu.html): AK VGR der Länder, 2019-2025
-- [Bruttowertschöpfung je Arbeitsstunde Verarbeitendes Gewerbe; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-arbeitsstunde-verarbeitendes-gewerbe-westdeuts.html): AK VGR der Länder, 2019-2025
+- [Bruttowertschöpfung je Erwerbstätigen, Verarbeitendes Gewerbe; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-erwerbstaetigen-verarbeitendes-gewerbe-westdeu.html): AK VGR der Länder, 2019-2025
+- [Bruttowertschöpfung je Arbeitsstunde, Verarbeitendes Gewerbe; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-arbeitsstunde-verarbeitendes-gewerbe-westdeuts.html): AK VGR der Länder, 2019-2025
 - [Bruttowertschöpfung je Erwerbstätigen, Handel/Gastgewerbe/Verkehr; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-erwerbstaetigen-handel-gastgewerbe-verkehr-wes.html): AK VGR der Länder, 2019-2025
 - [Bruttowertschöpfung je Erwerbstätigen, Unternehmensdienstleister; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-erwerbstaetigen-unternehmensdienstleister-west.html): AK VGR der Länder, 2019-2025
 - [Bruttowertschöpfung je Erwerbstätigen, Öffentliche und Sonstige Dienstleister; Westdeutschland=100](https://faktenmonitor.github.io/wirtschaftskraft/bruttowertschoepfung-je-erwerbstaetigen-oeffentliche-und-sonstige-dien.html): AK VGR der Länder, 2019-2025
@@ -64,14 +64,15 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 - [SVB mit akademischem Abschluss (Anteil an den SVB insgesamt)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/svb-mit-akademischem-abschluss-anteil-an-den-svb-insgesamt.html): Bundesagentur für Arbeit, 2019-2025
 - [SVB mit beruflichem Abschluss (Anteil an den SVB insgesamt)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/svb-mit-beruflichem-abschluss-anteil-an-den-svb-insgesamt.html): Bundesagentur für Arbeit, 2019-2025
 - [SVB ohne Abschluss (Anteil an den SVB insgesamt)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/svb-ohne-abschluss-anteil-an-den-svb-insgesamt.html): Bundesagentur für Arbeit, 2019-2025
-- [SVB in MINT-orientierten Wirtschaftsbereichen (Anteil an den SVB insgesamt)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/svb-in-mint-orientierten-wirtschaftsbereichen-anteil-an-den-svb-insges.html): BBSR, 2019-2023
-- [Beschäftigungsquote Ausländer (Anteil an Ausländern im erwerbsfähigen Alter)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/beschaeftigungsquote-auslaender-anteil-an-auslaendern-im-erwerbsfaehig.html): BBSR, 2019-2023
-- [Anteil ausländische Beschäftigte an allen Beschäftigten](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/anteil-auslaendische-beschaeftigte-an-allen-beschaeftigten.html): Bundesagentur für Arbeit, 2019-2025
+- [Beschäftigungsquote Ausländer (Anteil der SVB an Ausländern im erwerbsfähigen Alter, Wohnort)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/beschaeftigungsquote-auslaender-anteil-an-auslaendern-im-erwerbsfaehig.html): Bundesagentur für Arbeit, Statistisches Bundesamt, 2019-2025
+- [Anteil ausländische Beschäftigte an allen Beschäftigten (Arbeitsort)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/anteil-auslaendische-beschaeftigte-an-allen-beschaeftigten.html): Bundesagentur für Arbeit, 2019-2025
 - [Anteil Teilzeitbeschäftigte an allen Beschäftigten](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/anteil-teilzeitbeschaeftigte-an-allen-beschaeftigten.html): Bundesagentur für Arbeit, 2019-2025
 - [Branchenstruktur der SV-pflichtigen Beschäftigten: alle Wirtschaftsbereiche, unsortiert](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/branchenstruktur-der-sv-pflichtigen-beschaeftigten-alle-wirtschaftsber.html): Bundesagentur für Arbeit, 2025
 - [Branchenstruktur der SV-pflichtigen Beschäftigten: Verarbeitendes Gewerbe, unsortiert](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/branchenstruktur-der-sv-pflichtigen-beschaeftigten-verarbeitendes-gewe.html): Bundesagentur für Arbeit, 2025
 - [Branchenstruktur der SV-pflichtigen Beschäftigten: alle Wirtschaftsbereiche, sortiert](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/branchenstruktur-der-sv-pflichtigen-beschaeftigten-alle-wirtschaftsber-2.html): Bundesagentur für Arbeit, 2025
 - [Branchenstruktur der SV-pflichtigen Beschäftigten: Verarbeitendes Gewerbe, sortiert](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/branchenstruktur-der-sv-pflichtigen-beschaeftigten-verarbeitendes-gewe-2.html): Bundesagentur für Arbeit, 2025
+- [SVB in wissensintensiven Industrien (Anteil an den SVB im Verarbeitenden Gewerbe)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/svb-in-wissensintensiven-industrien-anteil-an-den-svb-im-verarbeitende.html): Bundesagentur für Arbeit, 2019-2025
+- [SVB in wissensintensiven unternehmensbezogenen Dienstleistungen (Anteil an den SVB im Dienstleistungssektor)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/svb-in-wissensintensiven-unternehmensbezogenen-dienstleistungen-anteil.html): Bundesagentur für Arbeit, 2019-2025
 - [Altersstruktur der Erwerbstätigen (Wohnort)](https://faktenmonitor.github.io/strukturdaten-zu-sv-pflichtigen-beschaeftigten-svb-erwerbstaetigen/altersstruktur-der-erwerbstaetigen-wohnort.html): Statistisches Bundesamt, 2025
 
 ## Sektoraler Strukturwandel
@@ -105,15 +106,15 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 ## Arbeitsnachfrage
 
 - [Erwerbstätige (Inland), Anteil an Deutschland](https://faktenmonitor.github.io/arbeitsnachfrage/erwerbstaetige-inland-anteil-an-deutschland.html): AK ETR der Länder, 2019-2025
-- [Erwerbstätigenquote (Wohnort) in %](https://faktenmonitor.github.io/arbeitsnachfrage/erwerbstaetigenquote-wohnort-in-prozent.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2024
+- [Erwerbstätigenquote (Wohnort) in %](https://faktenmonitor.github.io/arbeitsnachfrage/erwerbstaetigenquote-wohnort-in-prozent.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2025
 - [Erwerbstätige (Arbeitsort) je 100 erwerbsfähige Einwohner (Wohnort)](https://faktenmonitor.github.io/arbeitsnachfrage/erwerbstaetige-arbeitsort-je-100-erwerbsfaehige-einwohner-wohnort.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder/Statistisches Bundesamt, 2019-2025
 - [Erwerbstätige (Arbeitsort), Veränderung in %](https://faktenmonitor.github.io/arbeitsnachfrage/erwerbstaetige-arbeitsort-veraenderung-in-prozent.html): AK ETR der Länder, 2019-2025
 - [Arbeitsvolumen, Veränderung in %](https://faktenmonitor.github.io/arbeitsnachfrage/arbeitsvolumen-veraenderung-in-prozent.html): AK ETR der Länder, 2019-2025
 - [Arbeitsstunden pro Jahr](https://faktenmonitor.github.io/arbeitsnachfrage/arbeitsstunden-pro-jahr.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2025
-- [Pendlersaldo (Erwerbstätige) je 100 Erwerbstätige](https://faktenmonitor.github.io/arbeitsnachfrage/pendlersaldo-je-100-erwerbstaetige.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2024
+- [Pendlersaldo (Erwerbstätige) je 100 Erwerbstätige](https://faktenmonitor.github.io/arbeitsnachfrage/pendlersaldo-je-100-erwerbstaetige.html): eigene Berechnung auf Basis Grunddaten AK ETR der Länder, 2019-2025
 - [Auspendler (SV-Beschäftigte) in % der Beschäftigten am Wohnort](https://faktenmonitor.github.io/arbeitsnachfrage/auspendler-in-prozent-der-beschaeftigten-am-wohnort.html): Bundesagentur für Arbeit, 2019-2025
 - [Einpendler (SV-Beschäftigte) in % der Beschäftigten am Arbeitsort](https://faktenmonitor.github.io/arbeitsnachfrage/einpendler-in-prozent-der-beschaeftigten-am-arbeitsort.html): Bundesagentur für Arbeit, 2019-2025
-- [Pendlerverflechtungen: Auspendler (SVB-Beschäftigte) nach Zielländern in % der Beschäftigten am Wohnort](https://faktenmonitor.github.io/arbeitsnachfrage/pendlerverflechtungen-auspendler-svb-beschaeftigte-nach-ziellaendern-i.html): Bundesagentur für Arbeit, 2025
+- [Pendlerverflechtungen: Auspendler (SV-Beschäftigte) nach Zielländern in % der Beschäftigten am Wohnort](https://faktenmonitor.github.io/arbeitsnachfrage/pendlerverflechtungen-auspendler-sv-beschaeftigte-nach-ziellaendern-in.html): Bundesagentur für Arbeit, 2025
 - [Pendlerverflechtungen: Einpendler (SV-Beschäftigte) nach Herkunftsländern in % der Beschäftigten am Arbeitsort](https://faktenmonitor.github.io/arbeitsnachfrage/pendlerverflechtungen-einpendler-sv-beschaeftigte-nach-herkunftslaende.html): Bundesagentur für Arbeit, 2025
 - [Pendlerverflechtungen: Pendlersaldo (SV-Beschäftigte) nach Ländern in % der Beschäftigten am Arbeitsort](https://faktenmonitor.github.io/arbeitsnachfrage/pendlerverflechtungen-pendlersaldo-sv-beschaeftigte-nach-laendern-in-p.html): Bundesagentur für Arbeit, 2025
 
@@ -289,7 +290,7 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 - [Bevölkerung insg., 1991=100](https://faktenmonitor.github.io/bevoelkerung-aktuell/bevoelkerung-insg-1991-100.html): Statistisches Bundesamt, 2019-2025
 - [erwerbsfähige Bevölkerung (20-64 Jahre), 1991=100](https://faktenmonitor.github.io/bevoelkerung-aktuell/erwerbsfaehige-bevoelkerung-20-64-jahre-1991-100.html): Statistisches Bundesamt, 2019-2025
 - [Ausländeranteil in % der Bevölkerung](https://faktenmonitor.github.io/bevoelkerung-aktuell/auslaenderanteil-in-prozent-der-bevoelkerung.html): Statistisches Bundesamt, 2019-2025
-- [Anteil Schutzsuchende in % der Bevölkerung](https://faktenmonitor.github.io/bevoelkerung-aktuell/anteil-schutzsuchende-in-prozent-der-bevoelkerung.html): BBSR, 2019-2023
+- [Anteil Schutzsuchende in % der Bevölkerung](https://faktenmonitor.github.io/bevoelkerung-aktuell/anteil-schutzsuchende-in-prozent-der-bevoelkerung.html): Statistisches Bundesamt, 2019-2025
 - [Wanderungssaldo insg.](https://faktenmonitor.github.io/bevoelkerung-aktuell/wanderungssaldo-insg.html): Statistisches Bundesamt, 2019-2025
 - [Wanderungssaldo Inland je 1.000 Einwohner](https://faktenmonitor.github.io/bevoelkerung-aktuell/wanderungssaldo-inland-je-1-000-einwohner.html): Statistisches Bundesamt, 2019-2025
 - [Wanderungssaldo Ausland je 1.000 Einwohner](https://faktenmonitor.github.io/bevoelkerung-aktuell/wanderungssaldo-ausland-je-1-000-einwohner.html): Statistisches Bundesamt, 2019-2025
@@ -301,7 +302,7 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 - [Geburtenrate](https://faktenmonitor.github.io/bevoelkerung-aktuell/geburtenrate.html): Statistisches Bundesamt, 2019-2025
 - [Lebenserwartung bei Geburt (männlich/weiblich)](https://faktenmonitor.github.io/bevoelkerung-aktuell/lebenserwartung-bei-geburt-maennlich-weiblich.html): Statistisches Bundesamt, 2019-2024
 - [Altersstruktur der Bevölkerung insgesamt in %](https://faktenmonitor.github.io/bevoelkerung-aktuell/altersstruktur-der-bevoelkerung-insgesamt-in-prozent.html): Statistisches Bundesamt, 2025
-- [Altersstruktur der Erwerbstätigen (Wohnort) in %](https://faktenmonitor.github.io/bevoelkerung-aktuell/altersstruktur-der-erwerbstaetigen-wohnort-in-prozent.html): Statistisches Bundesamt, 2025
+- [Altersstruktur der Erwerbstätigen (Wohnort)](https://faktenmonitor.github.io/bevoelkerung-aktuell/altersstruktur-der-erwerbstaetigen-wohnort.html): Statistisches Bundesamt, 2025
 - [Durchschnittsalter der Bevölkerung insg.](https://faktenmonitor.github.io/bevoelkerung-aktuell/durchschnittsalter-der-bevoelkerung-insg.html): eigene Berechnungen auf Basis Grunddaten Statistisches Bundesamt, 2019-2025
 - [Ersatzquote](https://faktenmonitor.github.io/bevoelkerung-aktuell/ersatzquote.html): eigene Berechnungen auf Basis Grunddaten Statistisches Bundesamt, 2019-2025
 
@@ -317,7 +318,7 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 
 ## öffentliche Haushalte
 
-- [Personal im öffentlichen Dienst je 1.000 Einwohner](https://faktenmonitor.github.io/oeffentliche-haushalte/personal-im-oeffentlichen-dienst-je-1-000-einwohner.html): Statistisches Bundesamt, 2024
+- [Personal im öffentlichen Dienst je 1.000 Einwohner](https://faktenmonitor.github.io/oeffentliche-haushalte/personal-im-oeffentlichen-dienst-je-1-000-einwohner.html): Statistisches Bundesamt, 2025
 - [Anteil öffentliche Dienstleister an allen Erwerbstätigen in %](https://faktenmonitor.github.io/oeffentliche-haushalte/anteil-oeffentliche-dienstleister-an-allen-erwerbstaetigen-in-prozent.html): AK VGR der Länder, 2019-2024
 - [Staatsausgaben insg. je Einwohner, Westdeutschland=100](https://faktenmonitor.github.io/oeffentliche-haushalte/staatsausgaben-insg-je-einwohner-westdeutschland-100.html): Statistisches Bundesamt, 2025
 - [Personalausgaben je Einwohner, Westdeutschland=100](https://faktenmonitor.github.io/oeffentliche-haushalte/personalausgaben-je-einwohner-westdeutschland-100.html): Statistisches Bundesamt, 2025
@@ -337,7 +338,7 @@ DOI (Zenodo, aktuelle Fassung): https://doi.org/10.5281/zenodo.23663010
 - [öffentliche Schulden in % des BIP](https://faktenmonitor.github.io/oeffentliche-haushalte/oeffentliche-schulden-in-prozent-des-bip.html): Statistisches Bundesamt, 2019-2025
 - [öffentliche Schulden je Einwohner](https://faktenmonitor.github.io/oeffentliche-haushalte/oeffentliche-schulden-je-einwohner.html): Statistisches Bundesamt, 2019-2025
 - [Zins-Steuer-Quote in %](https://faktenmonitor.github.io/oeffentliche-haushalte/zins-steuer-quote-in-prozent.html): Statistisches Bundesamt, 2019-2025
-- [Bauinvestitionen des Staates je Einwohner, Westdeutschland=100](https://faktenmonitor.github.io/oeffentliche-haushalte/bauinvestitionen-des-staates-je-einwohner-westdeutschland-100.html): AK VGR der Länder, 2019-2023
+- [Bauinvestitionen des Staates je Einwohner, Westdeutschland=100](https://faktenmonitor.github.io/oeffentliche-haushalte/bauinvestitionen-des-staates-je-einwohner-westdeutschland-100.html): AK VGR der Länder, 2019-2024
 
 ## Energie und Umwelt
 
